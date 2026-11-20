@@ -1116,7 +1116,7 @@ a:hover {
     color: #fff;
 }
 
-.pricing-dPCR h2 {
+.pricing-dpcr h2 {
     background-color: #004D9F; 
     color: #fff;
 }
@@ -1303,6 +1303,7 @@ a:hover {
     .wrapper > .inner,
     .pricing-page-content,
     .pricing-amplicon,
+    .pricing-dpcr,
     .pricing-metag,
     .pricing-wgs,
     .pricing-client-pool,
@@ -1581,7 +1582,7 @@ a:hover {
 }
 .sample-requirements .metag { background-color: #C00000; } /* Dark Red */
 .sample-requirements .rnaseq { background-color: #538135; } /* Dark Green */
-.sample-requirements .dPCR { background-color: #004D9F; } /* Dark Blue */
+.sample-requirements .dpcr { background-color: #004D9F; } /* Dark Blue */
 
 
 /* Style the body rows (the list of requirements) */
