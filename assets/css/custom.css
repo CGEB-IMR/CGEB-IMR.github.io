@@ -1116,6 +1116,11 @@ a:hover {
     color: #fff;
 }
 
+.pricing-dPCR h2 {
+    background-color: #004D9F; 
+    color: #fff;
+}
+
 .pricing-extraction h2 {
     background-color: #800020; 
     color: #fff;
@@ -1576,6 +1581,7 @@ a:hover {
 }
 .sample-requirements .metag { background-color: #C00000; } /* Dark Red */
 .sample-requirements .rnaseq { background-color: #538135; } /* Dark Green */
+.sample-requirements .dPCR { background-color: #004D9F; } /* Dark Blue */
 
 
 /* Style the body rows (the list of requirements) */

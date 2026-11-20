@@ -63,9 +63,10 @@
 				<section>		
 					<p>The following protocol summaries are for the generation+sequencing of WGS/metagenome libraries (Illumina NextSeq or PacBio Vega) or PCR amplicons with multiple barcodes (ie: "indices") on 
 						either the Illumina MiSeq i100 machine (paired-end mode) of length approx. 400-500 bp (300+300 bp with ~100-200 bp overlap) or of longer reads on the PacBio Vega. It assumes an input 
-						of up to 384 (380 samples + 4 PCR controls) for MiSeq or 192 for Vega (190 samples + 2 PCR controls) or NextSeq2000 (92 metagenomes). These protocols are a synthesis of manufacturer's guidelines
-						and our current scientific research and development. They are summarized (primarily amplicon protocols) in the <b>"IMR paper"</b> here below that outlines <b>Microbiome Helper</b>, as well as on our 
-						<b>GitHub</b> site for <b>Microbiome Helper</b>, which outlines all the steps to follow for the bioinformatics processing, and on our <b>Protocols.io</b> site conatining the step-by-step wet-lab protocols:
+						of up to 384 (380 samples + 4 PCR controls) for MiSeq or 192 for Vega (190 samples + 2 PCR controls) or NextSeq2000 (192 metagenomes). Summary for our dPCR copy number quantification on 
+						the QIAGEN QIAcuity are also covered below. These protocols are a synthesis of manufacturer's guidelines and our current scientific research and development. They are summarized (primarily 
+						amplicon protocols) in the <b>"IMR paper"</b> here below that outlines <b>Microbiome Helper</b>, as well as on our <b>GitHub</b> site for <b>Microbiome Helper</b>, which outlines all the 
+						steps to follow for the bioinformatics processing, and on our <b>Protocols.io</b> site conatining the step-by-step wet-lab protocols (dPCR pending):
 						</p>
 						<ul class="default">
 							<li><a href="https://journals.asm.org/doi/10.1128/mSystems.00127-16" target="new"><b>Comeau AM, Douglas GM, Langille M.</b> 2017. Microbiome Helper: A custom and streamlined workflow for microbiome research. <i>mSystems</i>, 2:e00127-16.</a>
@@ -113,7 +114,7 @@
 					single round of PCR is done using "fusion primers" (Illumina adaptors + indices + specific regions) targeting various sub-regions of the <b>16S</b> (Bacteria/Archaea), <b>18S</b> 
 					(Eukarya, incl. Fungi) or <b>ITS2</b> (Fungi only) genes with multiplexing which allows up to 380 samples to be run. Preparation for PacBio Vega is essentially the same, except 
 					<b>full-length 16S/18S/ITS</b> fusion primers (PacBio barcodes + specific regions) are used instead. PCR products are verified visually by running on a high-throughput 
-					<b>Hamilton Nimbus Select</b> robot using <b>Coastal Genomics Analytical Gels</b>. The PCR reactions from the same samples are pooled in one plate, then cleaned-up and normalized. 
+					<b>Agilent Fragment Analyzer</b>. The PCR reactions from the same samples are pooled in one plate, then cleaned-up and normalized. 
 					Up to 380 (Illumina) or 190 (PacBio) samples are then pooled to make one library which is then quantified fluorometrically before sequencing.
 					</p>
 				</section>
@@ -185,7 +186,7 @@
 							<header>
 								<a name="libMetaT"></a><h3><i>&rarr; (Meta)transcriptomes ("RNA-Seq")</i></h3>
 							</header>
-							<p>We recently completed our evaluation of multiple RNA-Seq kits with rRNA depletion and have selected the <b>Zymo-Seq RiboFree Total RNA Library</b> kit for the	
+							<p>After an evaluation of multiple RNA-Seq kits with rRNA depletion, we selected the <b>Zymo-Seq RiboFree Total RNA Library</b> kit for the	
 							production of sufficiently rRNA-depleted libraries (using universal Bacteria/Archaea + Eukarya removal). Briefly, pure RNA samples are rRNA depleted, then the 
 							remaining mRNAs are converted to cDNA in a way that maintains stranded information, tagged with Illumina adaptors+barcodes, PCR amplified, purified using beads, then normalized for 
 							pooling + loading onto the NextSeq.
@@ -202,6 +203,21 @@
 								Long amplicons and <i>de novo</i> genomes are run on our <b>PacBio Vega</b> using SMRTcells which output roughly 20 Gb of HiFi sequence per cell of variable (long) 
 								lengths. For larger metagenomic/metatranscriptomic projects, we run on our <b>Illumina NextSeq 2000</b> using 150+150 bp paired-end chemistry (on P3 cells usually) generating up to 
 								~1.2 billion raw PE reads and ~360 Gb of sequence.
+							</p>
+					</section>
+
+					<section>
+							<header>
+								<a name="dPCR"></a><h1>Digital PCR Copy Number Quantification</h1>
+							</header>
+							<p>
+								Samples for dPCR copy# quantification are fluorescently quantified, substantially diluted (usually 100X+) then loaded into the <b>QIAGEN QIAcuity</b> in Nanoplates 
+								containing 8.5k	partitions. <b>"Ultraclean" UCP Probe Mix</b> is used in combination with primer+probe combinations targeting various sub-regions of the <b>16S</b> 
+								(Bacteria/Archaea), <b>18S</b> (Microeukaryotes) or <b>ITS</b> (Fungi) for up to 96 samples (controls included) per plate. For clients wishing to quantify custom targets, 
+								we can either use the above UCP Probe Mix if primer+probe combos are provided (preferred due to lower background noise), or use the <b>EvaGreen Mix</b> if a primer-only 
+								assay is desired. Existing qPCR primer(+probe) assays can directly be translated to dPCR without the need for changes to oligos or thermal programs. View our 
+								<a href="docs/IMR-dPCR_Summary-Nov2026.pdf" class="download-link" target="_blank">dPCR Service Summary</a> for more information about our in-house rRNA gene targets and 
+								validation.
 							</p>
 					</section>
 
